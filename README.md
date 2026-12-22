@@ -1,4 +1,4 @@
-Written 2023-01-25 11:48 KST · Updated 2026-12-22 17:23 KST
+작성 2023-01-25 11:48 KST · 수정 2026-12-22 18:55 KST
 
 # FP32 Arithmetic Units in Verilog
 
